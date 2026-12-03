@@ -1,0 +1,33 @@
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1341] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1343] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/3ca02472-9bbb-4bc7-84c8-dd7dca9ee55b.jsonl.deleted.2026-11-29T03-00-53.745Z#L5] User: Write a dream diary entry from these memory fragments: - Assistant: [assistant turn failed before producing content] - User: Write a dream diary entry from these memory fragments: - date: 2026-11-25 title: Daily Status Summary tags: ["hea
+[main/sessions/main/3ca02472-9bbb-4bc7-84c8-dd7dca9ee55b.jsonl.deleted.2026-11-29T03-00-53.745Z#L5] User: fragments: - Was heute passiert ist: Status checks performed. - date: 2026-11-24 title: Daily Status Summary tags: ["heartbeat", "status", "automation"] projects: [inf - User: content] - User: Write a dream diary entry from these memory f
+[main/sessions/main/3ca02472-9bbb-4bc7-84c8-dd7dca9ee55b.jsonl.deleted.2026-11-29T03-00-53.745Z#L5] User: Taken: Checked system health. - Notes: System status logged. - date: 2026-11-27 title: Daily Status Summary tags: ["heartbeat", "status", "automation"] projects: [infrastructure] - summary: Automated daily health check summary. - User: Wr
+[main/sessions/main/3ca02472-9bbb-4bc7-84c8-dd7dca9ee55b.jsonl.deleted.2026-11-29T03-00-53.745Z#L5] User: unavailable in this run. - A memory trace surfaced, but details were unavailable in this run. - Prefer a fresh angle; do not replay the same first-day framing unless newer fragments change it.
+[main/sessions/main/3ca02472-9bbb-4bc7-84c8-dd7dca9ee55b.jsonl.deleted.2026-11-29T03-00-53.745Z#L6] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1345] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1347] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1349] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1351] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1353] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1355] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1357] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1359] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1361] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1363] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1365] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1367] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/960b13ec-6d96-44a2-9d5f-a594aa178305.jsonl.deleted.2026-11-29T03-00-54.400Z#L5] User: Write a dream diary entry from these memory fragments: - Was heute passiert ist: Status checks performed. - date: 2026-11-26 title: Daily Status Summary tags: ["heartbeat", "status", "automation"] projects: [infrastructure] - Actions Take
+[main/sessions/main/960b13ec-6d96-44a2-9d5f-a594aa178305.jsonl.deleted.2026-11-29T03-00-54.400Z#L6] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/dab3fb74-ce97-44f1-b2c9-50f9d9ea8fbb.jsonl.deleted.2026-11-29T03-00-54.381Z#L5] User: Write a dream diary entry from these memory fragments: - date: 2026-11-26 title: Daily Status Summary tags: ["heartbeat", "status", "automation"] projects: [infrastructure] - date: 2026-11-27 title: Daily Status Summary tags: ["heartbeat"
+[main/sessions/main/dab3fb74-ce97-44f1-b2c9-50f9d9ea8fbb.jsonl.deleted.2026-11-29T03-00-54.381Z#L6] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1369] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1371] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1373] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1375] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1377] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1379] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1381] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1383] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1385] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1387] Assistant: [assistant turn failed before producing content]
