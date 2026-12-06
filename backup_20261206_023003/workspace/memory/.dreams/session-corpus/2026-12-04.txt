@@ -1,0 +1,34 @@
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1581] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1583] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/3429bf54-82c7-4d7b-b326-a59ab5fade26.jsonl.deleted.2026-12-04T03-01-09.481Z#L5] User: Write a dream diary entry from these memory fragments: - Assistant: [assistant turn failed before producing content] - User: Write a dream diary entry from these memory fragments: - Assistant: [assistant turn failed before producing conte
+[main/sessions/main/3429bf54-82c7-4d7b-b326-a59ab5fade26.jsonl.deleted.2026-12-04T03-01-09.481Z#L5] User: [infrastructure] - Was heute passiert ist: Status checks performed. - Was heute passiert ist: Status checks performed. - Assistant: [assistant turn failed before producing c - User: ["heartbeat", "status", "automation"] projects: - User: 
+[main/sessions/main/3429bf54-82c7-4d7b-b326-a59ab5fade26.jsonl.deleted.2026-12-04T03-01-09.481Z#L5] User: fragments: - Actions Taken: Checked system health. - summary: Automated daily health check summary. - Notes: System status logged. Recurring themes: - - Theme: `status` kept surfacing across 25 memories. - User: Write a dream diary entry 
+[main/sessions/main/3429bf54-82c7-4d7b-b326-a59ab5fade26.jsonl.deleted.2026-12-04T03-01-09.481Z#L6] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/59138c02-e357-45fd-9671-64a234306d10.jsonl.deleted.2026-12-04T03-00-44.586Z#L5] User: Write a dream diary entry from these memory fragments: - Assistant: [assistant turn failed before producing content] - User: Write a dream diary entry from these memory fragments: - Assistant: [assistant turn failed before producing conte
+[main/sessions/main/59138c02-e357-45fd-9671-64a234306d10.jsonl.deleted.2026-12-04T03-00-44.586Z#L5] User: details were unavailable in this run. - Prefer a fresh angle; do not replay the same first-day framing unless newer - User: Write a dream diary entry from these memory f - User: Write a dream diary entry from these memory fragments: - Ass
+[main/sessions/main/59138c02-e357-45fd-9671-64a234306d10.jsonl.deleted.2026-12-04T03-00-44.586Z#L5] User: crystallized into something lasting: - Actions Taken: Checked system health. - summar - Assistant: [assistant turn failed before producing content] - User: Write a d - User: title: Daily Status Summ - User: content] - User: Write - User: 
+[main/sessions/main/59138c02-e357-45fd-9671-64a234306d10.jsonl.deleted.2026-12-04T03-00-44.586Z#L5] User: checks performed. - date: 2026-11-26 title: Daily Status Summ - User: content] - User: Write a dream diary entry from these memory fragments: - date: 2026-11-25 title: Daily Status Summary tags: ["heartbeat", "status", "automation"] pro -
+[main/sessions/main/59138c02-e357-45fd-9671-64a234306d10.jsonl.deleted.2026-12-04T03-00-44.586Z#L5] User: memory trace surfaced, but details were unavailable in this run. - A memory trace surfaced, but details were unavailable in this run. - A memory trace surfaced, but details were unavailable in this run. - Prefer a fresh angle; do not repl
+[main/sessions/main/59138c02-e357-45fd-9671-64a234306d10.jsonl.deleted.2026-12-04T03-00-44.586Z#L6] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1585] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1587] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1589] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1591] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1593] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1595] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1597] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1599] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1601] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1603] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1605] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1607] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1609] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1611] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1613] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1615] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1617] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1619] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1621] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1623] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1625] Assistant: [assistant turn failed before producing content]
+[main/sessions/main/87f113b3-0af1-41fb-a43b-5e2238d0298f.jsonl#L1627] Assistant: [assistant turn failed before producing content]

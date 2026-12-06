@@ -1,5 +1,5 @@
 ---
-date: 2026-11-26
+date: 2026-12-05
 title: Undelivered Notifications
 tags: ["automation", "incident", "telegram"]
 projects: [general]
@@ -12,11 +12,11 @@ summary: Generic notification queue — messages a script could not deliver.
        bash scripts/telegram-send.sh --flush
      Blocker nudges have their own queue: memory/undelivered-nudges.md -->
 
-## 2026-11-26 02:45 UTC — telegram-send — ✅ Backup Push erfolgreich
-<!-- fp: eef4dfc1cae7e3e93834656fb7fd6a8166a65eb4 -->
+## 2026-12-05 02:45 UTC — telegram-send — ✅ Backup Push erfolgreich
+<!-- fp: 25216354c7dc68528b64677b1f6022aaaa631388 -->
 ✅ Backup Push erfolgreich
 
-📅 2026-11-26 02:45:15 UTC
+📅 2026-12-05 02:45:14 UTC
 Backups wurden zu GitHub gepusht
 
 🔗 https://github.com/vfranz01/OC_WP_BCK
